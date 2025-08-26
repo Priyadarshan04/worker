@@ -1,0 +1,12 @@
+pycache/
+*.pyc
+.venv
+venv
+.mypy_cache
+.pytest_cache
+.git
+.env
+.DS_Store
+logs
+tmp
+temp
